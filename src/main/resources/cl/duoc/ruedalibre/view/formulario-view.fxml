@@ -13,12 +13,13 @@
 
 <VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="cl.duoc.ruedalibre.controller.FormularioController"
+      stylesheets="@/cl/duoc/ruedalibre/view/estilos.css"
       spacing="10" prefWidth="440">
     <padding>
         <Insets top="15" right="15" bottom="15" left="15"/>
     </padding>
 
-    <Label text="Datos de la Bicicleta" style="-fx-font-size: 15px; -fx-font-weight: bold;"/>
+    <Label text="Datos de la Bicicleta" styleClass="titulo-seccion"/>
 
     <GridPane hgap="10" vgap="8">
         <columnConstraints>
@@ -64,7 +65,7 @@
     </GridPane>
 
     <Separator/>
-    <Label text="Datos del Cliente" style="-fx-font-size: 15px; -fx-font-weight: bold;"/>
+    <Label text="Datos del Cliente" styleClass="titulo-seccion"/>
 
     <GridPane hgap="10" vgap="8">
         <columnConstraints>
@@ -90,8 +91,8 @@
 
     <HBox spacing="10">
         <Button fx:id="btnGuardar" text="Guardar" onAction="#onGuardar"/>
-        <Button text="Cancelar" onAction="#onCancelar"/>
+        <Button text="Cancelar" onAction="#onCancelar" styleClass="boton-rojo"/>
     </HBox>
 
-    <Label fx:id="lblMensaje" style="-fx-font-weight: bold;" wrapText="true"/>
+    <Label fx:id="lblMensaje" styleClass="mensaje-estado" wrapText="true"/>
 </VBox>

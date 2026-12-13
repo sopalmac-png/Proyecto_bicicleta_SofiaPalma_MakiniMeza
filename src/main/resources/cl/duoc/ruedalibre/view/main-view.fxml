@@ -12,12 +12,13 @@
 
 <VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="cl.duoc.ruedalibre.controller.MainController"
+      stylesheets="@/cl/duoc/ruedalibre/view/estilos.css"
       spacing="10" prefWidth="900" prefHeight="500">
     <padding>
         <Insets top="15" right="15" bottom="15" left="15"/>
     </padding>
 
-    <Label text="Tienda de Bicicletas Ruedalibre" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <Label text="Tienda de Bicicletas Ruedalibre" styleClass="titulo-principal"/>
 
     <HBox spacing="10" alignment="CENTER_LEFT">
         <Label text="Buscar:"/>
@@ -25,8 +26,8 @@
         <Label text="Tipo:"/>
         <ComboBox fx:id="cbFiltroTipo" prefWidth="130"/>
         <Button text="Nueva" onAction="#onNueva"/>
-        <Button text="Editar" onAction="#onEditar"/>
-        <Button text="Eliminar" onAction="#onEliminar"/>
+        <Button text="Editar" onAction="#onEditar" styleClass="boton-azul"/>
+        <Button text="Eliminar" onAction="#onEliminar" styleClass="boton-rojo"/>
     </HBox>
 
     <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
@@ -41,5 +42,5 @@
         </columns>
     </TableView>
 
-    <Label fx:id="lblMensaje" style="-fx-font-weight: bold;" wrapText="true"/>
+    <Label fx:id="lblMensaje" styleClass="mensaje-estado" wrapText="true"/>
 </VBox>
